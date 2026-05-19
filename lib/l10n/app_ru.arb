@@ -1,0 +1,17 @@
+{
+  "loginTitle": "Авторизация",
+  "loginHint": "Логин",
+  "passwordHint": "Пароль",
+  "loginButton": "Войти",
+  "errorEmpty": "Поля не могут быть пустыми",
+  "homeTitle": "Главный экран",
+  "welcome": "Добро пожаловать, пользователь!",
+  "description": "Это приложение поддерживает 4 языка.",
+  "settingsTitle": "Настройки",
+  "currentLanguage": "Текущий язык: Русский",
+  "changeLanguage": "Выберите язык",
+  "languageEnglish": "Английский",
+  "languageRussian": "Русский",
+  "languageGerman": "Немецкий",
+  "languageChinese": "Китайский"
+}

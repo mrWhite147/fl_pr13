@@ -1,0 +1,17 @@
+{
+  "loginTitle": "Anmeldung",
+  "loginHint": "Benutzername",
+  "passwordHint": "Passwort",
+  "loginButton": "Einloggen",
+  "errorEmpty": "Felder dürfen nicht leer sein",
+  "homeTitle": "Hauptbildschirm",
+  "welcome": "Willkommen, Benutzer!",
+  "description": "Diese App unterstützt 4 Sprachen.",
+  "settingsTitle": "Einstellungen",
+  "currentLanguage": "Aktuelle Sprache: Deutsch",
+  "changeLanguage": "Sprache auswählen",
+  "languageEnglish": "Englisch",
+  "languageRussian": "Russisch",
+  "languageGerman": "Deutsch",
+  "languageChinese": "Chinesisch"
+}

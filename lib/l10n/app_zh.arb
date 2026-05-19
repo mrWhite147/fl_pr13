@@ -1,0 +1,17 @@
+{
+  "loginTitle": "登录",
+  "loginHint": "用户名",
+  "passwordHint": "密码",
+  "loginButton": "登录",
+  "errorEmpty": "字段不能为空",
+  "homeTitle": "首页",
+  "welcome": "欢迎，用户！",
+  "description": "此应用程序支持 4 种语言。",
+  "settingsTitle": "设置",
+  "currentLanguage": "当前语言：中文",
+  "changeLanguage": "选择语言",
+  "languageEnglish": "英语",
+  "languageRussian": "俄语",
+  "languageGerman": "德语",
+  "languageChinese": "中文"
+}

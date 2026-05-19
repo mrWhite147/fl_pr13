@@ -1,0 +1,17 @@
+{
+  "loginTitle": "Login",
+  "loginHint": "Username",
+  "passwordHint": "Password",
+  "loginButton": "Sign In",
+  "errorEmpty": "Fields cannot be empty",
+  "homeTitle": "Main Screen",
+  "welcome": "Welcome, user!",
+  "description": "This app supports 4 languages.",
+  "settingsTitle": "Settings",
+  "currentLanguage": "Current language: English",
+  "changeLanguage": "Select Language",
+  "languageEnglish": "English",
+  "languageRussian": "Russian",
+  "languageGerman": "German",
+  "languageChinese": "Chinese"
+}
